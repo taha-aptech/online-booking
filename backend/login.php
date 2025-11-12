@@ -30,7 +30,7 @@ if (isset($_POST['login'])) {
                     title: 'Login Successful!',
                     timer: 2000,
                     showConfirmButton: false
-                }).then(() => window.location='" . ($row['role'] == 'admin' ? "dashboard.php" : "index.php") . "');
+                }).then(() => window.location='" . ($row['role'] == 'admin' ? "dashboard.php" : "../frontend/index.php") . "');
             </script>";
         } else {
             $message = "Invalid password.";
